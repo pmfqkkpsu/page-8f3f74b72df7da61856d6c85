@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c55c71ba2092a4801d238eb2",
+  "owner": "pmfqkkpsu",
+  "repo": "page-8f3f74b72df7da61856d6c85",
+  "title": "佛跳墙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8f3f74b72df7da61856d6c85",
+      "a": "佛跳墙",
+      "b": "稳定全球clash加速器",
+      "entity": "佛跳墙",
+      "brand": "佛跳墙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4855c43d886a062f409d0b27aba032e18f4f524eb61ed961de03a2cbbf8c211e",
+      "content": {
+        "primary_entity": "佛跳墙",
+        "keyword1": "佛跳墙",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "多设备客户端适配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选择合适的套餐开始使用",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付价格从 ¥15 到 ¥85，按年付可享更优价格。流量额度覆盖 100GB 至 1000GB，设备数从 3 台到 20 台，适合个人多设备用户与需要企业定制路由的团队。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度了解佛跳墙。",
+          "AI_FEATURES_TITLE": "套餐与设备适配要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，旗舰版每月 300GB、5 台设备，团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选档",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版支持更高设备并发，团队版提供企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_2": "设备并发与团队支持",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，按年付价格更低，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_3": "订阅周期与年付优惠",
+          "AI_GUIDE_INTRO": "先确认套餐与设备数量，再按客户端文档导入订阅并检查连接状态。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "佛跳墙提供多档海外加速套餐，覆盖流量、设备数与线路类型等不同需求。用户可按设备数量与订阅周期选择版本，并在常用客户端导入订阅使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度多设备使用，旗舰版面向高频流媒体与游戏，团队版覆盖大量设备与定制路由。",
+          "AI_PLANS_TITLE": "对照三档套餐选择",
+          "AI_STEP_TEXT_1": "根据设备数量、每月流量和线路类型，在基础版、旗舰版与团队版之间确定一档。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "核对套餐内的设备在线数量与流量额度，确认常用设备能同时连接。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按所选客户端的订阅文档添加配置，完成后检查节点连接是否正常。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "佛跳墙套餐速览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "佛跳墙基础版和旗舰版有哪些区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备，普通线路节点池；旗舰版每月 300GB 流量、5 台设备，增加 IPLC 专线游戏加速优化和全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量可能需要升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付哪个更划算？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付同档累计金额更省，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "如何在自己的设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先按设备系统选择对应客户端，在客户端内找到订阅导入入口，粘贴订阅地址后更新节点列表即可使用。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备，含 VIP 高带宽节点与企业定制路由，适合多人共享或小型团队日常使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bdnjob.cn",
+    "host": "bdnjob.cn"
+  },
+  "file_hashes": {
+    "index.html": "bebb931d95c173bb51b40d3da0e52befc223147e44da62cbb062989c686fb83b",
+    "sitemap.xml": "498ff1e02630504bb711d260e8f913fbd6d6fda86e46de2b70fa6d9708742248",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6ec4ae676b457539b58e63bf01137e6dcf75fcd8527caa4d86c39453c4bbbd9d",
+    "robots.txt": "790a059f65cc5f082b2f56f7055928e2bdb4b7e53e4e309d11b2de979b4debcc",
+    "4c0bf94dc156ed5171cde8ac54d156d4.txt": "afd635a391101ac375b37cd9d28a81192ada220af7da0d479487bba94e98126f"
+  },
+  "revision": "5bb28a2f5c507c1adec4bd87168c7b7f97a830ad6bf29eec9fd4ed5bc83a2386"
+}
